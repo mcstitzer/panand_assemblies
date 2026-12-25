@@ -33,11 +33,21 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      ## (2026-12-25) only the web site, not all of figures/ (Pages sites must stay under 1 GB): the index pages (index.html,
+      ## index_v1.html = the first site, index_v2.html = the revision pages), the card photos and the two page folders
+      ## (v2: pages + png/ + libs/ + {six}_files/, written by figures/render_species_pages_revision.R)
+      - name: Stage the site
+        run: |
+          mkdir -p _site/panand_species_htmls_revision
+          cp figures/index*.html _site/
+          cp -r figures/images figures/panand_species_htmls _site/
+          cd figures/panand_species_htmls_revision
+          cp -r *.html png libs *_files ../../_site/panand_species_htmls_revision/ 2>/dev/null || true
+          cd ../..; du -sh _site
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: './figures'
+          path: './_site'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
