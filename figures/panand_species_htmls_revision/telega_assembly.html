@@ -176,19 +176,18 @@ pre code {
 <p><a href="telega.html">Back to the <em>Thelepogon elegans</em>
 page</a></p>
 <div
-id="the-assembly-is-haploid-and-the-genome-is-tetraploidreduced.-it-has-a-haploid-genome-size-of-3010-mb-and-has-10-haploid-chromosomes."
+id="the-assembly-is-allelic-and-the-genome-is-diploidreduced.-it-has-a-haploid-genome-size-of-1500-mb-and-has-5-haploid-chromosomes."
 class="section level4">
-<h4>The assembly is haploid, and the genome is tetraploidreduced. It has
-a haploid genome size of 3,010 Mb, and has 10 haploid chromosomes.</h4>
+<h4>The assembly is allelic, and the genome is diploidreduced. It has a
+haploid genome size of 1,500 Mb, and has 5 haploid chromosomes.</h4>
 </div>
 <div id="chromosome-names" class="section level3">
 <h3>Chromosome names</h3>
 <p>Chromosome-scale sequences of the released <em>Thelepogon
 elegans</em> assembly. Chromosomes are numbered by length (longest copy
-first); letters are subgenomes, A being the subgenome that keeps the
-most genes. <em>Paspalum</em> chromosome is the <em>P. vaginatum</em>
-chromosome most of its syntenic genes match (same numbers as sorghum
-chromosomes).</p>
+first), and _hap1 / _hap2 the two haplotypes. <em>Paspalum</em>
+chromosome is the <em>P. vaginatum</em> chromosome most of its syntenic
+genes match (same numbers as sorghum chromosomes).</p>
 <table>
 <thead>
 <tr class="header">
@@ -200,61 +199,61 @@ chromosomes).</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td align="left">chr1A</td>
+<td align="left">chr1_hap1</td>
 <td align="right">306.9</td>
 <td align="left">Chr01+Chr10</td>
 <td align="right">3818</td>
 </tr>
 <tr class="even">
-<td align="left">chr1B</td>
+<td align="left">chr1_hap2</td>
 <td align="right">372.5</td>
 <td align="left">Chr01+Chr10</td>
 <td align="right">3847</td>
 </tr>
 <tr class="odd">
-<td align="left">chr2A</td>
+<td align="left">chr2_hap1</td>
 <td align="right">300.3</td>
 <td align="left">Chr04+Chr07+Chr08</td>
 <td align="right">3101</td>
 </tr>
 <tr class="even">
-<td align="left">chr2B</td>
+<td align="left">chr2_hap2</td>
 <td align="right">372.5</td>
 <td align="left">Chr04+Chr07+Chr08</td>
 <td align="right">3099</td>
 </tr>
 <tr class="odd">
-<td align="left">chr3A</td>
+<td align="left">chr3_hap1</td>
 <td align="right">289.4</td>
 <td align="left">Chr02+Chr06</td>
 <td align="right">3137</td>
 </tr>
 <tr class="even">
-<td align="left">chr3B</td>
+<td align="left">chr3_hap2</td>
 <td align="right">331.0</td>
 <td align="left">Chr02+Chr06</td>
 <td align="right">3013</td>
 </tr>
 <tr class="odd">
-<td align="left">chr4A</td>
+<td align="left">chr4_hap1</td>
 <td align="right">278.5</td>
 <td align="left">Chr03+Chr09</td>
 <td align="right">3272</td>
 </tr>
 <tr class="even">
-<td align="left">chr4B</td>
+<td align="left">chr4_hap2</td>
 <td align="right">320.2</td>
 <td align="left">Chr03+Chr09</td>
 <td align="right">3199</td>
 </tr>
 <tr class="odd">
-<td align="left">chr5A</td>
+<td align="left">chr5_hap1</td>
 <td align="right">167.5</td>
 <td align="left">Chr05</td>
 <td align="right">411</td>
 </tr>
 <tr class="even">
-<td align="left">chr5B</td>
+<td align="left">chr5_hap2</td>
 <td align="right">195.2</td>
 <td align="left">Chr05</td>
 <td align="right">364</td>
@@ -268,27 +267,26 @@ class="section level3">
 vaginatum</em></h3>
 <p>Like dotplots shown in Figure 3 of the main text, this shows syntenic
 blocks in <em>Thelepogon elegans</em> along the y-axis, vs <em>P.
-vaginatum</em> on the x-axis. As Thelepogon elegans is a
-tetraploidreduced with a haploid assembly, we expect NA paths for any
-x-axis position. Rows are labelled with the release chromosome
-names.</p>
+vaginatum</em> on the x-axis. As Thelepogon elegans is a diploidreduced
+with an allelic assembly, we expect NA paths for any x-axis position.
+Rows are labelled with the release chromosome names.</p>
 <p><img src="png/telega.png" alt="" width="100%" style="display: block; margin: auto;" /></p>
 </div>
 <div id="every-chromosome-assembly-support-repeats-and-genes"
 class="section level3">
 <h3>Every chromosome: assembly support, repeats and genes</h3>
 <p>One figure per group of homologous chromosomes of <em>Thelepogon
-elegans</em>, with the copy from each subgenome stacked and the evidence
-drawn along each: the top bar is colored by the <em>Paspalum
-vaginatum</em> chromosome of its syntenic genes (Paspalum chromosome
-numbers are the same as sorghum chromosome numbers), with ticks above it
-at joins between contigs in the assembly. The black line is Hi-C
-support: contacts spanning each 1 Mb position relative to what is
-expected for that distance (log2). A correctly assembled chromosome
-stays near zero; a misjoin drops sharply toward the level of contacts
-between chromosomes, and points below the dashed line are marked in red.
-Blue triangles are centromeres called from the Hi-C. Below are repeats
-by superfamily (the top of the band is 1 Mb of repeat per 1 Mb bin) and
+elegans</em>, with both haplotypes stacked and the evidence drawn along
+each: the top bar is colored by the <em>Paspalum vaginatum</em>
+chromosome of its syntenic genes (Paspalum chromosome numbers are the
+same as sorghum chromosome numbers), with ticks above it at joins
+between contigs in the assembly. The black line is Hi-C support:
+contacts spanning each 1 Mb position relative to what is expected for
+that distance (log2). A correctly assembled chromosome stays near zero;
+a misjoin drops sharply toward the level of contacts between
+chromosomes, and points below the dashed line are marked in red. Blue
+triangles are centromeres called from the Hi-C. Below are repeats by
+superfamily (the top of the band is 1 Mb of repeat per 1 Mb bin) and
 Helixer genes per Mb (grey).</p>
 <div id="chromosome-1" class="section level4">
 <h4>Chromosome 1</h4>
